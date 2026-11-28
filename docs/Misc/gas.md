@@ -29,6 +29,22 @@ sheet.getRange("B10").setValue("ここはB10")
 const resp = UrlFetchApp.fetch(url);
 ```
 
+### Post
+
+`key1=value1&key2=value2&...`形式のpayloadで元が辞書型の変数であれば、文字列を組み立てる必要はなく辞書型をそのまま指定すればよい。
+
+```javascript
+const payload = {
+  key1: "value1",
+  key2: "value2"
+}
+
+const resp = UrlFetchApp.fetch(url, {
+  method: 'post',
+  payload: payload
+})
+````
+
 ## UI
 
 [Class Browser、`inputBox()`、`msgBox()`はdeprecated](https://developers.google.com/apps-script/reference/base/browser?hl=ja)
