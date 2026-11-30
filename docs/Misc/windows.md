@@ -33,7 +33,8 @@ win11でデフォルトSnippingToolが起動するのを抑止するには、設
 <https://www.microsoft.com/ja-jp/evalcenter/download-windows-11-enterprise>
 
 通常イメージは以下から入手。  
-[Windows 11 のダウンロード](https://www.microsoft.com/ja-jp/software-download/windows11)
+[Windows 11 のダウンロード](https://www.microsoft.com/ja-jp/software-download/windows11)  
+「プロダクトキーがありません」で進めれば90日間評価用となる。
 
 ### Windows10
 
