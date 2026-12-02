@@ -186,3 +186,14 @@ Ctrl + Alt + Home
 ## CLI
 
 [Windows commands | Microsoft Learn](https://learn.microsoft.com/ja-jp/windows-server/administration/windows-commands/windows-commands)
+
+## Tools
+
+### Procmon
+
+[プロセス モニター - Sysinternals | Microsoft Learn](https://learn.microsoft.com/ja-jp/sysinternals/downloads/procmon)
+
+アンインストーラーは無いため手動削除
+
+- [How to remove Procmon64 from system - Microsoft Q&A](https://learn.microsoft.com/en-in/answers/questions/5974592/how-to-remove-procmon64-from-system)
+- [How to remove or unload PROCMON24.SYS, because it blocks games from running - Microsoft Q&A](https://learn.microsoft.com/en-us/answers/questions/1138050/how-to-remove-or-unload-procmon24-sys-because-it-b)
