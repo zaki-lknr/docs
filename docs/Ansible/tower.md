@@ -10,6 +10,10 @@
 - [ダウンロード Red Hat Ansible Automation Platform](https://access.redhat.com/downloads/content/480)
 - [Red Hat Ansible Automation Platform | 2.7 | Install containerized Ansible Automation Platform | Red Hat Documentation](https://docs.redhat.com/en/documentation/red_hat_ansible_automation_platform/2.7/install-con_aap_containerized_installation_intro)
 
+## リリースノート(patch毎)
+
+[Red Hat Ansible Automation Platform | 2.7 | Patch releases | Red Hat Documentation](https://docs.redhat.com/en/documentation/red_hat_ansible_automation_platform/2.7/whats_new-async_updates)
+
 ## アップグレード
 
 ### 2.4.x to 2.4.y
