@@ -31,6 +31,12 @@ command | jq '.[] | [.name, .count]'
 command | jq '.list[0].key'
 ```
 
+## 複数の値を取得
+
+```console
+command | jq '.path.key1','.path.key2'
+```
+
 ## 配列要素を全て出力
 
 ```console
