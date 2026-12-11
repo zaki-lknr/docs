@@ -16,6 +16,11 @@ docker run -d -p 9090:9090 quay.io/prometheus/prometheus:v3.2.1
 
 [prometheus/documentation/examples/prometheus.yml at main · prometheus/prometheus](https://github.com/prometheus/prometheus/blob/main/documentation/examples/prometheus.yml)
 
+### データ保存期間
+
+デフォルト15day  
+UIであれば`http://<prometheus>:9090/flags`の`--storage.tsdb.retention.time`の値で確認できる。
+
 ## Exporter
 
 ### Node Exporter
