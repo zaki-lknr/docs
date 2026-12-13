@@ -31,7 +31,8 @@ echo $ACC_STORAGE_PROFILE
 
 ### 自動シャットダウン
 
-メニューの「操作」＞「自動シャットダウン」から設定可能。
+メニューの「操作」＞「自動シャットダウン」から設定可能。  
+[VM の自動シャットダウン - Azure Virtual Machines | Microsoft Learn](https://learn.microsoft.com/ja-jp/azure/virtual-machines/auto-shutdown-vm?tabs=portal)
 
 ## AKS
 
