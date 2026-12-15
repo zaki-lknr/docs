@@ -78,6 +78,10 @@ Towerは実行中で良い。
 - ver 2.4 [Chapter 27. Backup and restore | Red Hat Product Documentation](https://docs.redhat.com/en/documentation/red_hat_ansible_automation_platform/2.4/html/automation_controller_administration_guide/controller-backup-and-restore#controller-backup-and-restore)
 - ver 2.5 [Chapter 15. Backup and restore | Red Hat Product Documentation](https://docs.redhat.com/en/documentation/red_hat_ansible_automation_platform/2.5/html/configuring_automation_execution/controller-backup-and-restore)
 
+## 起動と停止
+
+[コンテナー化された Ansible Automation Platform 2.5 を systemd で停止/起動/再起動および無効化/有効化する方法](https://access.redhat.com/kb/7090499)
+
 ## アンインストール
 
 [How to uninstall Red Hat Ansible Controller(Ansible Automation Platform 2.x)? - Red Hat Customer Portal](https://access.redhat.com/solutions/6733721)
