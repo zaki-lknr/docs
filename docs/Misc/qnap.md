@@ -58,3 +58,9 @@ AppCenterで「Container Station」をインストール
 ### SSH
 
 [SSH を使用して QNAP NAS にアクセスするにはどうしたらいいですか？ | QNAP](https://www.qnap.com/ja-jp/how-to/faq/article/ssh-%E3%82%92%E4%BD%BF%E7%94%A8%E3%81%97%E3%81%A6-qnap-nas-%E3%81%AB%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%99%E3%82%8B%E3%81%AB%E3%81%AF%E3%81%A9%E3%81%86%E3%81%97%E3%81%9F%E3%82%89%E3%81%84%E3%81%84%E3%81%A7%E3%81%99%E3%81%8B)
+
+### システム領域の容量
+
+[SSH ターミナルを使用して /tmp および /mnt/HDA_ROOT のスペース使用量を確認する方法は？ | QNAP](https://www.qnap.com/ja-jp/how-to/faq/article/how-to-check-tmp-and-mnt-hda-root-space-usage-via-ssh-terminal?utm_source=chatgpt.com)
+
+> `/tmp`と`/mnt/HDA_ROOT`はどちらもシステム管理ディレクトリです。QTS はその内容を自動的に作成および削除します。通常の状況では、手動で監視やクリーンアップを行う必要はありません。ファイルシステムのいずれかが深刻なスペース不足に陥った場合、QTS はシステム通知を発行します。
