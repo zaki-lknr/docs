@@ -30,6 +30,12 @@ $ git clone -b <branch-name> <repository-URL> -l app-src-work
 $ git clone <repository-url> <local-path>
 ```
 
+### サブモジュール含めてclone
+
+```console
+git clone --recurse-submodules <repository-url>
+```
+
 ## ローカルリポジトリ作成
 
 リポジトリ用ディレクトリを作ってそのディレクトリ上で`git init`して`README.md`をinitial commitする。
