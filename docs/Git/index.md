@@ -159,7 +159,7 @@ error: Please commit or stash them.
 エラーになるので、退避してrebaseする
 
 ```console
-$ git stash save
+$ git stash push
 $ git rebase origin/hogehoge
 $ git stash pop
 ```
@@ -481,16 +481,17 @@ git stash list
 
 ### 退避
 
-現在の未コミットの変更をstashへ退避
+現在の未コミットの変更をstashへ退避  
+昔は`git stash save`だったがdeprecatedであり現在は`push`を使う。
 
 ```console
-git stash save
+git stash push
 ```
 
 ### 名前付きの退避
 
 ```console
-git stash save comment
+git stash push comment
 ```
 
 `list`実行時にコメントが表示される。
