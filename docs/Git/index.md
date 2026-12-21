@@ -496,6 +496,12 @@ git stash push comment
 
 `list`実行時にコメントが表示される。
 
+### 未追跡ファイルも退避
+
+```console
+git stash push -u
+```
+
 ### 退避データをもとに戻す
 
 ```console
