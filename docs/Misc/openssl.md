@@ -79,6 +79,18 @@ openssl req ... -subj '/C=JP/ST=Tokyo/L=Daiba/CN=example.org'
 - OU(Organization Unit Name): 部門名
 - CN(Common Name): FQDN
 
+## リモートの証明書確認
+
+```console
+openssl s_client -connect <addr>:<port> -showcerts < /dev/null
+```
+
+### 証明書のファイル化
+
+```console
+openssl s_client -connect <addr>:<port> -showcerts < /dev/null | openssl x509 > cert.pem
+```
+
 ## ファイル内容確認
 
 ### RSA秘密鍵の確認
