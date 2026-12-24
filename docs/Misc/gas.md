@@ -83,3 +83,11 @@ if (button == ui.Button.YES) {
 - スクリプトプロパティ
 - ユーザープロパティ
 - ドキュメントプロパティ
+
+## トリガー
+
+### シンプルなトリガー
+
+[シンプルなトリガー | Apps Script | Google for Developers](https://developers.google.com/apps-script/guides/triggers?hl=ja)
+
+- `onEdit(e)`: スプレッドシートの値が更新されたら起動
