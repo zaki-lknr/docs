@@ -19,6 +19,14 @@ var val = sheet.getRange("B10").getValue();
 sheet.getRange("B10").setValue("ここはB10")
 ```
 
+## 実装
+
+### 日付
+
+```javascript
+const today = Utilities.formatDate(new Date(), 'Asia/Tokyo', 'yyyyMMdd');
+```
+
 ## HTTP通信
 
 `UrlFetchApp.fetch()`を使う。
