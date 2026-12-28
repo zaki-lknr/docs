@@ -263,3 +263,10 @@ fatal: Need to specify how to reconcile divergent branches.
 
 push済みのコミットとrebaseして追加されたコミットで情報が食い違ってる場合などで発生。  
 `git pull --rebase`すれば取り込める。
+
+### 作成済みローカルリポジトリからREADME込みで作ったリモートリポジトリへのpush
+
+「fatal: refusing to merge unrelated histories」が出る場合。  
+`--allow-unrelated-histories`を付与する。
+
+<https://qiita.com/mei28/items/85bc881ac1f26332ac15>
