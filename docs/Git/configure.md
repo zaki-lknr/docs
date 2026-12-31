@@ -128,6 +128,20 @@ pushする場合は以下の通り
 git push -u hoge <branch-name>
 ```
 
+### X.509エラー回避
+
+自己署名証明書のリモートリポジトリの場合のHTTPS接続でエラーになる場合。
+
+```console
+# 1回のみの無効化
+git -c http.sslVerify=false push
+```
+
+```console
+# 対象リポジトリの無効化設定 (--localは省略可)
+git config --local http.sslVerify false
+```
+
 ## gitconfig
 
 ### コマンドのalias
